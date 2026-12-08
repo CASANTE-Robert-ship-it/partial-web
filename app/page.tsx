@@ -2,9 +2,11 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
+import Categories from "@/components/Categories";
 
 import "@/components/Hero.css";
 import "@/components/Features.css";
+import "@/components/Categories.css";
 
 export default function Home() {
   return (
@@ -14,6 +16,7 @@ export default function Home() {
       <main>
         <Hero />
         <Features />
+        <Categories />
       </main>
     </>
   );
